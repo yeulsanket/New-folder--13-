@@ -1,0 +1,23 @@
+user
+register
+login
+authentication
+
+
+
+post 
+like{connection}
+create 
+save post 
+like post 
+
+user = {
+    username :String
+    email : String
+    password :String
+    bio : String
+    followers  :array
+    profile_pict:img
+
+
+}  
